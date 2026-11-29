@@ -1,3 +1,5 @@
+<img src="assets/banner.png" width="1000" alt="Wijdane Lamsadi — AI and Data Science, Full-Stack Development, PFE internship from January 2027">
+
 # Wijdane Lamsadi
 
 **Final-year engineering student · Artificial Intelligence, Data Science & Full-Stack Development**
@@ -7,7 +9,7 @@ I study Information and Communication Systems Engineering at ENSA El Jadida. My 
 **Open to a six-month final-year engineering internship (PFE) starting January 2027.**  
 El Jadida, Morocco · [Portfolio](https://wijdanelamsaadi-commits.github.io/portfolio-lamsadi/) · [LinkedIn](https://www.linkedin.com/in/lamsadi-wijdane-a236bb257/)
 
-## Selected projects
+## Featured projects
 
 | Project | Focus |
 | --- | --- |
@@ -26,7 +28,7 @@ El Jadida, Morocco · [Portfolio](https://wijdanelamsaadi-commits.github.io/port
 - **Full stack** — FastAPI, React, TypeScript, Vite, Next.js, Java, Spring Boot, PostgreSQL, and Firebase.
 - **Development tools** — Git, Docker, and AWS Academy cloud labs.
 
-## Experience
+## Professional experience
 
 - **Talents Associate Group · Full-Stack & AI Intern · Jul–Sep 2026**  
   Worked on a talent management platform with FastAPI and React/TypeScript, including résumé parsing, CSV import, deduplication, and candidate-to-job matching.
