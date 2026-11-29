@@ -46,11 +46,11 @@ El Jadida, Morocco · [Portfolio](https://wijdanelamsaadi-commits.github.io/port
 ## GitHub activity
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=wijdanelamsaadi-commits&amp;show_icons=true&amp;hide_rank=true&amp;theme=transparent" width="420" alt="GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wijdanelamsaadi-commits&amp;layout=compact&amp;theme=transparent" width="335" alt="Top Languages in public repositories">
+  <img src="https://github-readme-stats.vercel.app/api?username=wijdanelamsaadi-commits&amp;show_icons=true&amp;hide_rank=true&amp;theme=default" width="420" alt="GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wijdanelamsaadi-commits&amp;layout=compact&amp;theme=default" width="335" alt="Top Languages in public repositories">
 </p>
 
-<img src="https://streak-stats.demolab.com/?user=wijdanelamsaadi-commits&amp;theme=transparent" width="530" alt="GitHub Contribution Streak">
+<img src="https://streak-stats.demolab.com/?user=wijdanelamsaadi-commits&amp;theme=default" width="530" alt="GitHub Contribution Streak">
 
 [View the contribution graph](https://github.com/wijdanelamsaadi-commits#js-contribution-activity).
 
