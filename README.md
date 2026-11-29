@@ -13,12 +13,14 @@ El Jadida, Morocco · [Portfolio](https://wijdanelamsaadi-commits.github.io/port
 
 | Project | Focus |
 | --- | --- |
-| [EduMentor AI](https://github.com/wijdanelamsaadi-commits/edumentor-ai) | Adaptive learning platform with a RAG chatbot, machine learning workflows, and separate student, teacher, parent, and administrator interfaces. |
-| TrustGuard | Team project combining transaction fraud detection, anomaly detection, and document analysis. See the [portfolio](https://wijdanelamsaadi-commits.github.io/portfolio-lamsadi/) for project context. |
-| [PneumoAI — Pneumonia Detection](https://github.com/wijdanelamsaadi-commits/pneumoai-multi-pathologies) | Educational computer-vision prototype for binary classification of chest X-rays with a FastAPI inference service and React interface. |
-| Talents Associate AI Recruitment Platform | Full-stack internship project covering résumé parsing, profile deduplication, and candidate-to-job matching. |
+| [EduMentor AI](https://github.com/wijdanelamsaadi-commits/edumentor-ai) | Adaptive learning platform with a RAG chatbot, machine learning workflows, and four user roles. |
+| [PneumoAI — Pneumonia Detection](https://github.com/wijdanelamsaadi-commits/pneumoai-multi-pathologies) | Educational chest X-ray classification prototype with a FastAPI inference service and a React interface. |
+| [Portfolio](https://github.com/wijdanelamsaadi-commits/portfolio-lamsadi) | Bilingual React portfolio with case studies, professional experience, and AWS Academy credentials. |
 | [Aurelia Jewelry](https://github.com/wijdanelamsaadi-commits/aurelia-jewelry-public) | Next.js and TypeScript storefront for browsing jewelry collections and managing a cart. |
-| [Portfolio](https://github.com/wijdanelamsaadi-commits/portfolio-lamsadi) | Bilingual React portfolio with project case studies, experience, and AWS Academy credentials. |
+| [Student Management API](https://github.com/wijdanelamsaadi-commits/student-management-spring-boot-tp) | Spring Boot coursework implementing a student-management REST API. |
+| [Spring Boot with Docker](https://github.com/wijdanelamsaadi-commits/tp15-spring-boot-docker) | Coursework on containerizing a Spring Boot application with Docker and Docker Compose. |
+
+The [portfolio](https://wijdanelamsaadi-commits.github.io/portfolio-lamsadi/) also covers TrustGuard, a team project on fraud detection, and the Talents Associate recruitment platform.
 
 ## Technical skills
 
@@ -52,7 +54,7 @@ El Jadida, Morocco · [Portfolio](https://wijdanelamsaadi-commits.github.io/port
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wijdanelamsaadi-commits&amp;layout=compact&amp;theme=default" width="335" alt="Top Languages in public repositories">
 </p>
 
-<img src="https://streak-stats.demolab.com/?user=wijdanelamsaadi-commits&amp;theme=default" width="530" alt="GitHub Contribution Streak">
+<img src="assets/contribution-streak.svg" width="530" alt="GitHub Contribution Streak (public snapshot, November 29, 2026)">
 
 [View the contribution graph](https://github.com/wijdanelamsaadi-commits#js-contribution-activity).
 
